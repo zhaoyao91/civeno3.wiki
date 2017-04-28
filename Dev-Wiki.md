@@ -21,3 +21,8 @@ Use [Recompose](https://github.com/acdlite/recompose) to build React components 
 Write stateless ui component first, then use Recompose to add traits and features.
 
 Customized traits should be written as HOCs(https://facebook.github.io/react/docs/higher-order-components.html) and composed into components using Recompose.
+
+## File Naming
+The files of React component should be named with capitalization style (e.g. HomePage.js).
+
+Other dirs and files should be named with underline style (e.g. file_utils.js).
